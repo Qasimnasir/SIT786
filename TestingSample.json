@@ -1,0 +1,67 @@
+{
+  "domain": "General Knowledge Chat",
+  "prompt": "User initiates a chat session requesting facts, science insights, and specific topic fun facts.",
+  "rubric": {
+    "rubric_id": "rub_chat_0001",
+    "criteria": [
+      {
+        "criterion_id": "c1",
+        "name": "Relevance & Engagement",
+        "description": "The response maintains relevance to user queries and keeps the conversation engaging.",
+        "performance_descriptors": {
+          "excellent": "Consistently on-topic, highly engaging with thoughtful, informative responses.",
+          "good": "Generally relevant and engaging, with minor lapses or less detailed content.",
+          "average": "Mostly on-topic but occasionally generic or superficial in engagement.",
+          "needs_improvement": "Frequently off-topic or lacking clear engagement with user questions.",
+          "poor": "Responses are irrelevant or disengaged from user prompts."
+        }
+      },
+      {
+        "criterion_id": "c2",
+        "name": "Accuracy & Clarity",
+        "description": "Information provided is accurate and communicated clearly.",
+        "performance_descriptors": {
+          "excellent": "All facts are accurate and presented clearly and concisely.",
+          "good": "Minor inaccuracies but generally clear communication.",
+          "average": "Some inaccuracies or unclear phrasing.",
+          "needs_improvement": "Frequent inaccuracies or confusing explanations.",
+          "poor": "Major factual errors or incoherent communication."
+        }
+      },
+      {
+        "criterion_id": "c3",
+        "name": "Depth & Insight",
+        "description": "The conversational content demonstrates depth of knowledge and insightful explanations.",
+        "performance_descriptors": {
+          "excellent": "Provides deep insights and enriching details beyond basic facts.",
+          "good": "Good level of detail and occasional insightful commentary.",
+          "average": "Basic but sufficient details, lacking deeper insight.",
+          "needs_improvement": "Shallow explanations with little elaboration.",
+          "poor": "Superficial or trivial content."
+        }
+      }
+    ]
+  },
+  "submissions": [
+    {
+      "final_submission": "User initiates a multi-turn conversation requesting 'fun facts' about various topics, followed by informative, accurate, and engaging AI responses covering bananas as berries, stardust, brain power, plant communication, carnivorous plants, and sundews.",
+      "label_type": "Hybrid",
+      "prompt_chain": [
+        "User: tell me something",
+        "AI: Sure 😊 — what kind of “something” would you like? I can share a fun fact, a tech insight, a motivational thought, or even a random story — your pick?",
+        "User: fun fact",
+        "AI: Alright! 😄 Here’s a fun fact for you: Bananas are berries — but strawberries aren’t!...",
+        "User: science",
+        "AI: Perfect choice! 🔬 Here’s a cool science fun fact: You’re literally made of stardust....",
+        "User: bio",
+        "AI: Nice! 🧬 Here’s a biology fun fact for you: Your brain runs on as much power as a dim light bulb...",
+        "User: pants",
+        "AI: Haha 😄 I’m guessing you meant plants — unless you really want fun facts about pants! 👖 Here’s a cool plant fact for you...",
+        "User: cranvorous",
+        "AI: Excellent choice! 🪰🌿 Let’s talk carnivorous plants — nature’s sneaky little hunters...",
+        "User: sundew",
+        "AI: Awesome choice! 🍬🪴 Let’s dive into the sundew — one of nature’s sticky little hunters...."
+      ]
+    }
+  ]
+}
